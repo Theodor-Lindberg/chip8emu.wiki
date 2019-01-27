@@ -1,4 +1,4 @@
-This is my implementation that I came up with after analyzing many different sources but it's mainly based on [this collected work][cowgod].
+This is my implementation that I came up with after analyzing many different sources scattered across the internet but it's mainly based on [this collected work][cowgod].
 
 ## Table of contents
 1. [Memory mapping](#1-Memory-mapping)
