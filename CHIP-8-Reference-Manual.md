@@ -1,9 +1,9 @@
-This is my implementation that I came up with after analyzing many different sources scattered across the internet but it's mainly based on [this collected work][cowgod].
+This is my implementation that I came up with after analyzing many different sources scattered across the internet but it's mainly based on [this collected work][cowgod]. Note that all binary numbers uses the little endian convention.
 
 ## Table of contents
 1. [Memory mapping](#1-Memory-mapping)  
-    1.1 [Font set](#1.1-Font-set)
-2. [Registers](#2-Registers)
+    1.1 [Font set](#1.1-Font-set)  
+    1.2 [Registers](#1.2-Registers)
 3. [Timers](#3-Timers)
 4. [Keyboard input](#4-Keyboard-input)
 5. [Instruction set](#5-Instruction-set)
@@ -43,7 +43,14 @@ Hex  | Binary    | Pixels
 ‭0x80 | 1000 0000‬ | *
 0xF0 | 1111 0000 | ****
 ```
-## 2 Registers
+### 1.2 Registers
+* 16 8-bit general purpose registers, but the last register is used as flag for many instructions (e.g a carry flag). Often referred to as V0-VF.
+* 16-bit index registry called 'I' which is used to store a temporary addresses.
+* 8-bit program counter that contains the current executing address.
+* 8-bit stack pointer that points to the current stack frame.
+* 16 frames of stack where each stack frame is 16-bit, it used to store addresses before jumping into subroutines. 
+* 8-bit register to store the value of the delay timer.
+* 8-bit register to store the value fo the sound timer. 
 
 ## 3 Timers
 
