@@ -50,7 +50,7 @@ Hex  | Binary    | Pixels
 * 8-bit stack pointer that points to the current stack frame.
 * 16 frames of stack where each stack frame is 16-bit, it used to store addresses before jumping into subroutines. 
 * 8-bit register to store the value of the delay timer.
-* 8-bit register to store the value fo the sound timer. 
+* 8-bit register to store the value of the sound timer. 
 
 ## 3 Timers
 
